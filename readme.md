@@ -42,8 +42,6 @@
 | **AGRI-TECH Equipment Rental System (Live)** | React, Next.js, Vercel | Platform connecting farmers with equipment & labor providers |
 | **Personal Portfolio Website (Live)** | React, Next.js, TypeScript | Professional portfolio showcasing skills & cloud projects |
 | **Cloud Monitoring Dashboard** | AWS EC2, CloudWatch | Real-time monitoring & alerting using CPU load simulation |
-| **Machine Learning Projects** | Python, Sklearn | Regression & classification mini-projects |
-| **Banking Portal System** | Python, Streamlit | Role-based banking application with transactions & dashboards |
 
 👉 *Check repositories for live demos & source code*
 
@@ -87,6 +85,7 @@
 > — **Saurabh Kumar**
 
 ⭐️ If you like my work, don’t forget to **star** the repositories!
+
 
 
 
