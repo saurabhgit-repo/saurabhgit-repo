@@ -6,7 +6,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0AA9FF&center=true&width=650&lines=AI+%26+ML+Engineer+in+the+Making+🤖;Python+Developer+🐍;Cloud+Computing+%7C+AWS+☁️;Building+Scalable+and+Impactful+Projects+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F78F07&center=true&width=600&lines=Full-Stack+Learner+%F0%9F%92%BB;AI+%7C+ML+Explorer+%F0%9F%A4%96;Clean+UI+and+Problem+Solver+%E2%9C%A8;Building+Projects+with+Impact" alt="Typing SVG" />
 </div>
 
 ---
@@ -88,3 +88,4 @@
 > — **Saurabh Kumar**
 
 ⭐️ If you like my work, don’t forget to **star** the repositories!
+
